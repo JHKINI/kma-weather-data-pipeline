@@ -4,6 +4,10 @@
 FastAPI와 React 대시보드로 조회하는 데이터 엔지니어링 프로젝트입니다.
 수집·검증·적재는 Apache Airflow DAG로 매일 자동 실행됩니다.
 
+## 결과화면
+| 하려는 일 입력 | 우선순위 선택 |
+| :---: | :---: |
+| <img src="kma-weather-data-pipeline/images/board1.png" width="600" alt="대시보드 홈"> | <img src="kma-weather-data-pipeline/images/board2.png" width="600" alt="데이터 조회"> |
 ---
 
 ## 📌 한눈에 보기
